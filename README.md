@@ -1,156 +1,413 @@
 # 🌙 LUNAR QUEST
+### Explore. Decide. Survive. Learn.
 
-**Explore. Decide. Survive. Learn.**
-A browser-based 3D junior astronaut mission trainer for children aged 7–12 — NASA Space Apps Challenge 2026.
+**An Interactive 3D Lunar Mission Simulator for Young Space Explorers**
 
-> All in-game resource values are **simulated educational values**, not NASA engineering measurements.
+LUNAR QUEST is a browser-based 3D educational simulation that places children aged 7–12 in the role of junior astronauts managing a research outpost on the Moon.
 
-## Quick start
+Instead of learning space science through passive reading, players explore a lunar environment, interact with outpost facilities, manage essential resources, make operational decisions and discover the scientific principles behind their choices.
 
-Requirements: [Node.js](https://nodejs.org/) 18+ (developed on Node 24).
+The experience combines interactive 3D exploration, deterministic resource simulation, mission-based learning and NASA DONKI space-weather information to introduce the challenges of living and working beyond Earth.
+
+🌐 **Live Demo:** [Play LUNAR QUEST](https://lunar-quest-eight.vercel.app/)
+
+> **Scientific integrity:** All in-game resource levels, operational scenarios, radiation alerts and mission consequences are simulated educational values. They are not NASA engineering measurements or actual lunar mission telemetry.
+
+---
+
+## 🚀 Project Vision
+
+Living on the Moon requires more than reaching its surface. Astronauts must continuously manage oxygen, water, energy, food, communication and crew safety in an environment that is very different from Earth.
+
+LUNAR QUEST turns these interconnected challenges into an interactive learning experience.
+
+Players become outpost commanders and discover how one operational decision can affect several systems. Every mission encourages exploration, resource awareness, scientific curiosity and responsible decision-making.
+
+### Core Learning Objectives
+
+- Understand the challenges of sustaining human life beyond Earth.
+- Explore the relationship between energy, oxygen, water and food.
+- Learn about lunar environmental hazards and space weather.
+- Understand communication delays in space exploration.
+- Develop resource-management and critical-thinking skills.
+- Connect real scientific information with interactive simulations.
+
+## 🎮 Gameplay Experience
+
+The game follows a simple learning cycle:
+
+**Discover → Decide → Experience → Learn**
+
+1. **Discover:** Explore the lunar outpost and understand the current challenge.
+2. **Decide:** Choose an operational action while considering its resource costs.
+3. **Experience:** Observe changes in the simulation and their consequences.
+4. **Learn:** Understand the scientific principles behind the outcome.
+
+An in-game mission assistant, ASTRA, guides players through the experience with simple explanations and contextual hints.
+
+### Interactive Lunar Outpost
+
+The environment contains six facilities, each representing an important part of a sustainable lunar research base.
+
+| Facility | Purpose | Learning Concept |
+|---|---|---|
+| 🏠 Habitat | Supports the crew | Life-support systems |
+| ⚡ Solar Power Station | Generates and allocates electricity | Energy management |
+| 🌱 Greenhouse | Produces food | Controlled agriculture |
+| 🛡️ Radiation Shelter | Provides simulated crew protection | Space-weather awareness |
+| 📡 Communication Station | Represents communication systems | Space communication |
+| 🚀 Rover Station | Supports surface exploration | Mission planning |
+
+### Resource Management
+
+Players monitor three headline indicators:
+
+- **Life Support:** Represents the availability of essential life-support resources.
+- **Power:** Represents solar generation and battery availability.
+- **Crew Safety:** Represents the simulated safety condition of the crew.
+
+The underlying simulation also tracks oxygen, water, food, battery capacity, system demand, plant health and other operational variables.
+
+Choices have trade-offs. Increasing oxygen production, for example, requires electricity that could otherwise support other systems.
+
+---
+
+## 🛰️ NASA DONKI Space-Weather Integration
+
+A key technical feature of LUNAR QUEST is its integration with NASA's **DONKI (Space Weather Database Of Notifications, Knowledge, Information)**.
+
+Official resources:
+
+- [NASA DONKI](https://kauai.ccmc.gsfc.nasa.gov/DONKI/)
+- [NASA Open APIs](https://api.nasa.gov/)
+
+The integration retrieves information about different space-weather event categories:
+
+| Event Type | Description |
+|---|---|
+| FLR | Solar flare events |
+| CME | Coronal Mass Ejections |
+| GST | Geomagnetic Storms |
+| SEP | Solar Energetic Particle events |
+
+### Data Integration Pipeline
+
+NASA DONKI API → Data Retrieval → Validation → Browser Cache / Archived Snapshot → Space-Weather Engine → Simulated Mission Alert
+
+**1. Data retrieval**
+
+The application requests available DONKI event records and processes the returned responses.
+
+**2. Data validation**
+
+Event records are checked and handled by type. Unavailable event categories are reported rather than silently treated as successful responses.
+
+**3. Caching**
+
+Previously downloaded records can be reused from browser storage to reduce repeated API requests and avoid unnecessary API consumption.
+
+**4. Archived fallback**
+
+The project includes a labelled archive containing real historical NASA event records. When live data is unavailable, the application can continue operating using the archive.
+
+**5. Simulation integration**
+
+The `RadiationEventEngine` interprets selected event information and translates it into simplified educational alerts and simulated shelter scenarios.
+
+### Data Availability Indicators
+
+The application distinguishes between:
+
+- **Live:** Data retrieved from NASA during the current session.
+- **Downloaded:** Previously retrieved data reused from browser cache, with its download time.
+- **Archived:** Historical NASA records used as fallback data.
+
+### Important Scientific Distinction
+
+DONKI provides space-weather event information. It does not provide direct radiation-dose measurements for the fictional lunar outpost in this project.
+
+LUNAR QUEST uses selected event characteristics as educational context for simulated mission scenarios. It does not claim to calculate actual astronaut radiation exposure or predict real lunar radiation conditions.
+
+Geomagnetic storms are also treated distinctly from solar particle events and solar flares because their physical effects are not interchangeable.
+
+### API Key Security
+
+The optional snapshot-generation script uses a Node.js environment variable named `NASA_API_KEY`.
+
+- The key is stored in `.env.local`.
+- `.env.local` is excluded from Git using `.gitignore`.
+- The key does not use a `VITE_` prefix.
+- The snapshot script does not print the key.
+- The browser-facing application uses NASA's shared `DEMO_KEY` for its live requests, which is subject to rate limits.
+
+To generate a new archived snapshot:
+
+1. Obtain a key from [NASA API](https://api.nasa.gov/).
+2. Copy `.env.example` to `.env.local`.
+3. Set your key:
+
+```env
+NASA_API_KEY=your_nasa_api_key
+```
+
+4. Run:
+
+```bash
+npm run donki:snapshot
+```
+
+The script requires SEP records to complete a successful snapshot update. If required data cannot be retrieved, the existing snapshot is preserved.
+
+---
+
+## 🧠 Simulation Architecture
+
+The simulation is designed around deterministic, independently testable resource engines.
+
+Rather than embedding operational calculations inside UI components, the project separates simulation logic, application state and visual presentation.
+
+### Simulation Engines
+
+| Module | Responsibility |
+|---|---|
+| `PowerAllocationEngine` | Solar generation, battery management and power allocation |
+| `LifeSupportEngine` | Oxygen generation, water recycling and food consumption |
+| `GreenhouseEngine` | Plant growth, crop health and harvest calculations |
+| `ResourceEngine` | Resource limits, storage capacity and shortfall tracking |
+| `RadiationEventEngine` | Converts selected NASA event information into simulated alerts |
+| `MissionEngine` | Mission progression, timed actions and mission statistics |
+| `ScoringEngine` | Mission scoring and star evaluation |
+
+### Simulation Time
+
+The simulation advances by one in-game hour every two real seconds at normal speed.
+
+Available speeds:
+
+- 1× Normal
+- 2× Accelerated
+- 4× Fast
+- Pause
+
+### Resource and Power Modelling
+
+The simulation includes:
+
+- Solar generation affected by sunlight and panel condition.
+- Battery storage with charging and discharge limits.
+- Priority-based power allocation.
+- Oxygen generation and crew consumption.
+- Water recycling and storage constraints.
+- Greenhouse growth based on limiting environmental resources.
+- Explicit resource shortfalls and failure tracking.
+
+The greenhouse uses the **Law of the Minimum**: plant growth is limited by the least available essential growth resource, such as light, water or nutrients.
+
+All numerical values are simplified educational model parameters rather than operational specifications for a real lunar base.
+
+---
+
+## 🧑‍🚀 Mission Progression
+
+LUNAR QUEST is structured as a sequence of progressively challenging lunar missions.
+
+| Mission | Title | Status |
+|---|---|---|
+| 01 | Welcome to the Moon | Playable |
+| 02 | Oxygen Emergency | Playable |
+| 03 | Space Greenhouse | Planned |
+| 04 | Radiation Alert | Planned |
+| 05 | Solar Panel Emergency | Planned |
+| 06 | Lost Communication | Planned |
+| 07 | Save the Lunar Outpost | Planned |
+
+Mission completion, best scores and stars are saved locally using browser `localStorage`. No account is required.
+
+### Mission 2: Oxygen Emergency
+
+The playable Oxygen Emergency mission challenges players to increase oxygen availability from 25% to 35% within 36 simulated hours.
+
+Players must consider several possible strategies, including restarting the oxygen generator, reducing non-essential electricity usage and cleaning dusty solar panels.
+
+Different strategies involve different resource costs and consequences. Failed attempts provide explanations and guidance for retrying.
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology | Usage |
+|---|---|
+| React | Component-based user interface |
+| TypeScript | Type-safe application and simulation logic |
+| Three.js | 3D graphics and rendering |
+| React Three Fiber | React-based 3D scene management |
+| Zustand | Application and simulation state management |
+| Vite | Development server and production bundling |
+| Tailwind CSS | Interface styling |
+| Vitest | Unit testing |
+| Browser automation | End-to-end smoke testing |
+| NASA DONKI API | Space-weather event information |
+| Vercel | Application deployment |
+
+The lunar environment, terrain, astronaut and facilities are procedurally generated using code rather than relying on external paid 3D assets.
+
+---
+
+## 📁 Project Structure
+
+```text
+LUNAR-QUEST/
+│
+├── src/
+│   ├── game/                 # 3D lunar environment and player controls
+│   │   ├── buildings/        # Interactive outpost facilities
+│   │   ├── Terrain.tsx
+│   │   ├── Sky.tsx
+│   │   ├── Astronaut.tsx
+│   │   └── PlayerController.tsx
+│   │
+│   ├── sim/                  # Independent simulation engines
+│   │   ├── PowerAllocationEngine.ts
+│   │   ├── LifeSupportEngine.ts
+│   │   ├── GreenhouseEngine.ts
+│   │   ├── ResourceEngine.ts
+│   │   ├── RadiationEventEngine.ts
+│   │   ├── simulation.ts
+│   │   └── missions/
+│   │
+│   ├── nasa/                 # NASA DONKI integration and archived data
+│   ├── store/                # Zustand state management
+│   ├── ui/                   # Interface and mission components
+│   ├── data/                 # Facility configuration
+│   ├── App.tsx
+│   └── main.tsx
+│
+├── scripts/
+│   └── fetch-donki-snapshot.mjs
+│
+├── tests/
+│   └── smoke.e2e.mjs
+│
+├── .env.example
+├── .gitignore
+├── package.json
+└── README.md
+```
+
+
+## 💻 Getting Started
+
+### Prerequisites
+
+- Node.js 18 or later
+- npm
+- A modern browser such as Chrome or Microsoft Edge
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd LUNAR-QUEST
+```
+
+Install dependencies:
 
 ```bash
 npm install
-npm run dev          # open http://localhost:5173
 ```
 
-| Command | What it does |
-|---|---|
-| `npm run dev` | Start the development server with hot reload |
-| `npm run typecheck` | TypeScript check only |
-| `npm run build` | Type-check + production build into `dist/` |
-| `npm run preview` | Serve the production build locally |
-| `npm test` | Unit tests for the simulation engines (Vitest) |
-| `npm run donki:snapshot` | Save real NASA DONKI records as the archived fallback (needs a working API key; see below) |
-| `npm run test:e2e` | Automated browser smoke test (needs `npm run dev` running and Chrome or Edge installed; set `CHROME_PATH` if not found) |
+Start the development server:
 
-## Controls
+```bash
+npm run dev
+```
 
-| Key | Action |
+Open:
+
+```text
+http://localhost:5173
+```
+
+### Available Commands
+
+| Command | Description |
 |---|---|
-| W A S D | Walk (relative to camera) |
+| `npm run dev` | Start the development server |
+| `npm run typecheck` | Run TypeScript checks |
+| `npm run build` | Generate the production build |
+| `npm run preview` | Preview the production build |
+| `npm test` | Run simulation unit tests |
+| `npm run test:e2e` | Run browser-based smoke tests |
+| `npm run donki:snapshot` | Retrieve and save NASA DONKI snapshot data |
+
+For end-to-end tests, the development server must be running and Chrome or Edge must be available. Configure `CHROME_PATH` if browser detection requires it.
+
+---
+
+## 🎮 Player Controls
+
+| Control | Action |
+|---|---|
+| W / A / S / D | Move the astronaut |
 | Shift | Run |
-| Space | Moon jump (real lunar gravity: 1.62 m/s²) |
-| Mouse drag / ← → ↑ ↓ | Rotate camera |
-| Mouse wheel | Zoom |
-| E | Use the nearby building / close panel |
-| Esc | Close panel |
+| Space | Jump |
+| Mouse Drag | Rotate the camera |
+| Arrow Keys | Rotate the camera |
+| Mouse Wheel | Zoom |
+| E | Interact with nearby facilities |
+| Esc | Close an open panel |
 
-## Project structure
+---
 
-```
-src/
-  main.tsx, App.tsx, index.css   App shell, global key handling, Tailwind
-  data/facilities.ts             The 6 outpost facilities: position, colliders, interaction range, kid-friendly text
-  store/gameStore.ts             Zustand store: game phase, nearby/open facility, visited list, toasts
-  game/                          Everything inside the 3D canvas (React Three Fiber)
-    terrainMath.ts               Deterministic height function + craters (shared by mesh and physics)
-    Terrain.tsx                  Regolith ground mesh + instanced rocks
-    Sky.tsx                      Stars, procedural Earth, Sun
-    World.tsx                    Scene assembly, lighting, facility labels & interaction rings
-    PlayerController.tsx         Movement, lunar-gravity jump, collisions, third-person camera
-    Astronaut.tsx                Procedural astronaut model + walk animation
-    playerState.ts               Per-frame mutable player data + keyboard tracking
-    buildings/                   Habitat, SolarStation, Greenhouse, RadiationShelter, CommsAntenna, Rover
-  sim/                           Pure, deterministic simulation (no React) — unit-tested
-    types.ts, constants.ts       Data model and every simulation rule/number (all simulated values)
-    PowerAllocationEngine.ts     Solar, battery, priority load-shedding, plan validation
-    LifeSupportEngine.ts         Oxygen, water recycling, food consumption
-    GreenhouseEngine.ts          Plant growth ("law of the minimum"), health, harvests
-    ResourceEngine.ts            Applies changes with storage limits + explicit shortfall reporting
-    simulation.ts                stepSimulation(state, dt): the time-step orchestrator + events
-    indicators.ts, forecast.ts   The 3 headline indicators; 24-hour "what if" forecast
-    __tests__/                   Engine unit tests
-    missions/                    MissionEngine (start/advance/timed actions/stats), ScoringEngine (stars),
-                                 mission definitions (m1Welcome, m2Oxygen; M3–M7 listed as "coming soon")
-  store/simStore.ts              Simulation clock, speed, player decisions, consequence records
-  store/missionStore.ts          Mission select/launch/advance/retry + saved progress (localStorage)
-  ui/sim/                        Building control panels, sliders, resource rows, forecast & consequence cards
-  ui/mission/                    MissionSelect, Briefing, MissionHUD (+ mission actions), ResultScreen (score, insights, Science Corner, quiz)
-  ui/                            DOM overlay: WelcomeScreen, HUD, Minimap, FacilityPanel, SimClock
-  sim/RadiationEventEngine.ts    Real NASA event → SIMULATED base alert, shelter, Crew Safety risk
-  nasa/                          NASA DONKI client, cache + fallback service, labelled archive
-  store/spaceWeatherStore.ts     Loads space weather once at start-up
-  ui/space/SpaceWeatherPanel.tsx Shelter panel: data-source badge, event list, drills, HUD banner
-scripts/fetch-donki-snapshot.mjs Saves real DONKI records into src/nasa/donki-snapshot.json
-tests/smoke.e2e.mjs              Headless-browser gameplay test (85 checks: M1 tour, DONKI fallback + live path,
-                                 radiation drill, M2 fail → retry → success)
+## 🧪 Testing and Quality
+
+The project includes automated tests for simulation behaviour and browser-level gameplay flows.
+
+The documented test suite includes:
+
+- Unit tests for resource and simulation engines.
+- Mission progression and scoring tests.
+- NASA DONKI data and fallback tests.
+- Browser smoke tests for facility exploration and mission interactions.
+- Mission retry and failure-path validation.
+
+## 🌍 Deployment
+
+The production application is deployed through Vercel.
+
+**Live application:** [https://lunar-quest-eight.vercel.app/](https://lunar-quest-eight.vercel.app/)
+
+To create a production build:
+
+```bash
+npm run build
 ```
 
-Totals: 83 unit tests (Vitest), 85 browser checks.
+The generated application is available in the `dist/` directory.
 
-Planned for later milestones: CommunicationEngine (`src/sim/`).
 
-## NASA space weather (DONKI)
+## 🔮 Future Enhancements
 
-At start-up the game asks [NASA DONKI](https://kauai.ccmc.gsfc.nasa.gov/DONKI/) (via [api.nasa.gov](https://api.nasa.gov/))
-for solar flares (FLR), coronal mass ejections (CME), geomagnetic storms (GST) and solar energetic particle events (SEP)
-from the last 30 days. Open the **Radiation Shelter** to see them.
+Planned directions for future development include:
 
-1. A copy younger than 6 hours saved in the browser is used first (saves the API limit).
-2. Otherwise live data is downloaded (10 s timeout per request). Missing types are reported, not hidden.
-3. If nothing can be loaded (offline, rate limit, error), the game shows a clearly labelled **archive** and keeps working.
-   The badge always says which one you see: *Live*, *downloaded at …*, or *Archived*.
+- Complete the remaining mission scenarios.
+- Expand the educational learning and assessment experience.
+- Introduce richer mission rewards and player achievements.
+- Improve ASTRA's contextual guidance.
+- Expand the space-weather data visualisation experience.
+- Develop communication-delay simulation scenarios.
+- Improve accessibility and mobile gameplay.
+- Expand mission debriefs and learning analytics.
 
-**Archive.** `src/nasa/donki-snapshot.json` (real DONKI records saved by `npm run donki:snapshot`) is used when it
-contains data. Until then the game uses six real 2024 events summarised from NASA pages (X9.0, X8.7 and X5.8 flares,
-the May 2024 CMEs, the G5 geomagnetic storm, energetic particles at Mars). Each one links to its NASA source.
-If NASA could not supply an event type when the snapshot was made (listed in its `failedTypes`, e.g. FLR while NASA's
-flare endpoint answered 404), that type is filled from those labelled hand-curated events.
+## 🌟 Why LUNAR QUEST?
 
-**Snapshot API key (Node only).** Get a free key at [api.nasa.gov](https://api.nasa.gov/), copy `.env.example` to
-`.env.local` (git-ignored) and set `NASA_API_KEY`. Only `npm run donki:snapshot` reads it; it has no `VITE_` prefix, so it
-never reaches the browser bundle, and the script never prints it. SEP records are required — if they fail, the existing
-snapshot is kept unchanged. The in-browser live view uses NASA's shared `DEMO_KEY` (often rate-limited) and falls back to
-the archive.
+LUNAR QUEST aims to make space science more than something children read about.
 
-**What the game does — and does not — claim.** DONKI describes events on the Sun and near Earth. It does **not** measure
-radiation at our pretend Moon base, and there are no astronaut dose readings in the game. The RadiationEventEngine turns an
-event into a **simulated** alert with simple rules: X-class flare or SEP → warning, M-class flare or CME 500–999 km/s → watch,
-CME ≥ 1000 km/s → warning, geomagnetic storm → no shelter needed (it disturbs Earth's magnetic field; it is not a radiation
-storm). Warning time and storm length are game values. The only "exposure" number is *hours spent outside the shelter
-during a simulated storm*.
+By combining interactive exploration, resource-management decisions, scientific explanations and authentic space-weather information, the project creates an opportunity for young learners to understand the complexity of sustaining life beyond Earth.
 
-In Mission 1 (free exploration) players can start a **practice drill** from any event: an alert appears, the shelter light
-blinks, Crew Safety drops while the crew is outside, and moving the crew into the shelter keeps them safe.
+**The Moon becomes their classroom. The outpost becomes their responsibility. Every decision becomes a learning opportunity.**
 
-## Missions
 
-| # | Mission | Status |
-|---|---|---|
-| 1 | Welcome to the Moon — visit all 6 facilities | Playable |
-| 2 | Oxygen Emergency — raise oxygen from 25 % to 35 % in 36 simulated hours | Playable |
-| 3–7 | Space Greenhouse, Radiation Alert, Solar Panel Emergency, Lost Communication, Save the Lunar Outpost | Coming in Milestone 5 |
-
-Completing a mission unlocks the next. Best score and stars are saved in this browser (`localStorage`, no login).
-
-**Mission 2 strategies (all tested):** restart the generator and cut the rover charger; restart it and send a
-spacewalk to clean the dusty panels (costs 0.6 kg oxygen, 3 h — needed for 3 stars); or restart it and switch off
-several non-essential systems. Doing nothing, or running the generator at half power, fails — and the result screen
-explains why, with a hint for the next try.
-
-## How the simulation works
-
-One simulated hour passes every 2 real seconds at 1× (pause / 2× / 4× available). Each step:
-
-1. **Power**: solar = 12 kW × sunlight × panel condition. Systems ask for power (max × slider).
-   The battery (40 kWh, max 6 kW) covers gaps. If there is still not enough, systems are powered in priority
-   order: Heat & Computers → Oxygen → Water → Comms → Grow Lights → Rover charger.
-2. **Greenhouse**: growth speed = the *smallest* of light, water and nutrients (law of the minimum).
-   A crop takes 48 h at full speed and gives 20 meals × plant health.
-3. **Life support**: the oxygen generator makes up to 0.2 kg/h; 4 crew breathe ~0.137 kg/h
-   (inspired by NASA's ~0.82 kg per person per day planning value). The recycler recovers up to 90 % of used water.
-4. **Resources** are clamped to [0, capacity]; running out is tracked as an explicit failure and logged.
-
-Players can never plan more power than solar + battery can deliver; the slider stops and explains why.
-
-## Milestone status
-
-- [x] **M1 — Playable 3D Moon environment** (terrain, sky, astronaut, 6 interactive facilities, HUD, minimap)
-- [x] **M2 — Functional resource engine** (power, life support, greenhouse, time-step, live panels, forecasts, 37 unit tests)
-- [x] **M3 — First complete mission** (mission select, briefing, Oxygen Emergency with 3 strategies, scoring/stars, result + Science Corner + quiz, retry, saved progress)
-- [x] **M4 — NASA DONKI integration** (live + cache + labelled archive, RadiationEventEngine, shelter drills, 32 new unit tests)
-- [ ] M5 — Remaining missions
-- [ ] M6 — Rewards, ASTRA, saved progress, deployment
-
-No external 3D models, images or paid assets are used — all geometry and textures are generated in code.
+**Explore. Decide. Survive. Learn.**
