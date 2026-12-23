@@ -1,0 +1,1606 @@
+{
+  "capturedAt": "2026-11-15T04:41:45.885Z",
+  "rangeStart": "2024-05-01",
+  "rangeEnd": "2024-05-31",
+  "source": {
+    "name": "NASA DONKI — Space Weather Database Of Notifications, Knowledge, Information",
+    "provider": "Community Coordinated Modeling Center (CCMC), NASA Goddard Space Flight Center",
+    "api": "https://api.nasa.gov/DONKI",
+    "website": "https://kauai.ccmc.gsfc.nasa.gov/DONKI/",
+    "note": "Unmodified DONKI records (normalised for the game). Each event links to its NASA DONKI record."
+  },
+  "counts": {
+    "CME": 144,
+    "GST": 5,
+    "SEP": 14
+  },
+  "failedTypes": [
+    "FLR"
+  ],
+  "events": [
+    {
+      "id": "2024-05-31T04:17:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-31T04:17:00.000Z",
+      "speedKmS": 817,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31245/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 817 km/s"
+    },
+    {
+      "id": "2024-05-30T21:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-30T21:12:00.000Z",
+      "speedKmS": 571,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31243/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 571 km/s"
+    },
+    {
+      "id": "2024-05-30T09:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-30T09:24:00.000Z",
+      "speedKmS": 750,
+      "sourceLocation": "S10E80",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31217/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 750 km/s"
+    },
+    {
+      "id": "2024-05-30T03:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-30T03:48:00.000Z",
+      "speedKmS": 561,
+      "sourceLocation": "S22E60",
+      "activeRegion": 13697,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31226/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 561 km/s"
+    },
+    {
+      "id": "2024-05-30T01:25:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-30T01:25:00.000Z",
+      "speedKmS": 332,
+      "sourceLocation": "S40E90",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31228/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 332 km/s"
+    },
+    {
+      "id": "2024-05-29T23:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-29T23:24:00.000Z",
+      "speedKmS": 579,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31230/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 579 km/s"
+    },
+    {
+      "id": "2024-05-29T21:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-29T21:12:00.000Z",
+      "speedKmS": 541,
+      "sourceLocation": "S25E70",
+      "activeRegion": 13697,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31232/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 541 km/s"
+    },
+    {
+      "id": "2024-05-29T18:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-29T18:48:00.000Z",
+      "speedKmS": 302,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31224/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 302 km/s"
+    },
+    {
+      "id": "2024-05-29T17:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-29T17:36:00.000Z",
+      "speedKmS": 723,
+      "sourceLocation": "S21E70",
+      "activeRegion": 13697,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31220/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 723 km/s"
+    },
+    {
+      "id": "2024-05-29T14:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-29T14:48:00.000Z",
+      "speedKmS": 1033,
+      "sourceLocation": "S23E70",
+      "activeRegion": 13697,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31200/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,033 km/s"
+    },
+    {
+      "id": "2024-05-29T05:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-29T05:24:00.000Z",
+      "speedKmS": 310,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31189/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 310 km/s"
+    },
+    {
+      "id": "2024-05-29T02:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-29T02:12:00.000Z",
+      "speedKmS": 791,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31210/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 791 km/s"
+    },
+    {
+      "id": "2024-05-29T01:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-29T01:48:00.000Z",
+      "speedKmS": 853,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31204/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 853 km/s"
+    },
+    {
+      "id": "2024-05-28T23:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-28T23:12:00.000Z",
+      "speedKmS": 607,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31195/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 607 km/s"
+    },
+    {
+      "id": "2024-05-28T19:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-28T19:48:00.000Z",
+      "speedKmS": 976,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31191/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 976 km/s"
+    },
+    {
+      "id": "2024-05-28T05:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-28T05:36:00.000Z",
+      "speedKmS": 755,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31176/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 755 km/s"
+    },
+    {
+      "id": "2024-05-27T20:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-27T20:12:00.000Z",
+      "speedKmS": 262,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31174/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 262 km/s"
+    },
+    {
+      "id": "2024-05-27T07:23:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-27T07:23:00.000Z",
+      "speedKmS": 1220,
+      "sourceLocation": "S21E95",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31161/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,220 km/s"
+    },
+    {
+      "id": "2024-05-26T17:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-26T17:24:00.000Z",
+      "speedKmS": 435,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31170/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 435 km/s"
+    },
+    {
+      "id": "2024-05-25T17:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-25T17:24:00.000Z",
+      "speedKmS": 652,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31155/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 652 km/s"
+    },
+    {
+      "id": "2024-05-24T20:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-24T20:48:00.000Z",
+      "speedKmS": 854,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31147/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 854 km/s"
+    },
+    {
+      "id": "2024-05-24T13:25:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-24T13:25:00.000Z",
+      "speedKmS": 718,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31119/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 718 km/s"
+    },
+    {
+      "id": "2024-05-24T12:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-24T12:12:00.000Z",
+      "speedKmS": 518,
+      "sourceLocation": "N45W75",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31121/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 518 km/s"
+    },
+    {
+      "id": "2024-05-24T10:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-24T10:48:00.000Z",
+      "speedKmS": 289,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31123/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 289 km/s"
+    },
+    {
+      "id": "2024-05-24T08:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-24T08:12:00.000Z",
+      "speedKmS": 374,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31129/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 374 km/s"
+    },
+    {
+      "id": "2024-05-24T07:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-24T07:36:00.000Z",
+      "speedKmS": 360,
+      "sourceLocation": "S14W67",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31127/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 360 km/s"
+    },
+    {
+      "id": "2024-05-24T05:00:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-24T05:00:00.000Z",
+      "speedKmS": 463,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31125/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 463 km/s"
+    },
+    {
+      "id": "2024-05-24T03:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-24T03:12:00.000Z",
+      "speedKmS": 521,
+      "sourceLocation": "S12W78",
+      "activeRegion": 13679,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31131/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 521 km/s"
+    },
+    {
+      "id": "2024-05-23T22:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-23T22:36:00.000Z",
+      "speedKmS": 943,
+      "sourceLocation": "N19E80",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31133/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 943 km/s"
+    },
+    {
+      "id": "2024-05-23T17:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-23T17:24:00.000Z",
+      "speedKmS": 342,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31135/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 342 km/s"
+    },
+    {
+      "id": "2024-05-23T13:25:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-23T13:25:00.000Z",
+      "speedKmS": 512,
+      "activeRegion": 13679,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31108/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 512 km/s"
+    },
+    {
+      "id": "2024-05-23T10:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-23T10:12:00.000Z",
+      "speedKmS": 337,
+      "activeRegion": 13679,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31106/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 337 km/s"
+    },
+    {
+      "id": "2024-05-23T07:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-23T07:12:00.000Z",
+      "speedKmS": 274,
+      "sourceLocation": "S12E03",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31098/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 274 km/s"
+    },
+    {
+      "id": "2024-05-23T06:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-23T06:48:00.000Z",
+      "speedKmS": 649,
+      "sourceLocation": "S32E18",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31100/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 649 km/s"
+    },
+    {
+      "id": "2024-05-23T04:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-23T04:24:00.000Z",
+      "speedKmS": 507,
+      "sourceLocation": "S10W62",
+      "activeRegion": 13679,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31104/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 507 km/s"
+    },
+    {
+      "id": "2024-05-23T03:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-23T03:12:00.000Z",
+      "speedKmS": 455,
+      "sourceLocation": "S09W60",
+      "activeRegion": 13679,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31143/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 455 km/s"
+    },
+    {
+      "id": "2024-05-23T01:25:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-23T01:25:00.000Z",
+      "speedKmS": 469,
+      "sourceLocation": "S35E45",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31092/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 469 km/s"
+    },
+    {
+      "id": "2024-05-22T17:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-22T17:24:00.000Z",
+      "speedKmS": 492,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31112/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 492 km/s"
+    },
+    {
+      "id": "2024-05-22T11:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-22T11:36:00.000Z",
+      "speedKmS": 488,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31086/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 488 km/s"
+    },
+    {
+      "id": "2024-05-22T04:00:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-22T04:00:00.000Z",
+      "speedKmS": 429,
+      "sourceLocation": "S06W52",
+      "activeRegion": 13679,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31082/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 429 km/s"
+    },
+    {
+      "id": "2024-05-22T03:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-22T03:36:00.000Z",
+      "speedKmS": 306,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31141/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 306 km/s"
+    },
+    {
+      "id": "2024-05-21T20:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-21T20:24:00.000Z",
+      "speedKmS": 522,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31077/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 522 km/s"
+    },
+    {
+      "id": "2024-05-21T20:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-21T20:12:00.000Z",
+      "speedKmS": 345,
+      "sourceLocation": "S06W47",
+      "activeRegion": 13679,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31079/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 345 km/s"
+    },
+    {
+      "id": "2024-05-21T14:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-21T14:36:00.000Z",
+      "speedKmS": 531,
+      "sourceLocation": "S23W77",
+      "activeRegion": 13683,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31075/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 531 km/s"
+    },
+    {
+      "id": "2024-05-21T13:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-21T13:36:00.000Z",
+      "speedKmS": 660,
+      "sourceLocation": "S47E15",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31065/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 660 km/s"
+    },
+    {
+      "id": "2024-05-21T08:00:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-21T08:00:00.000Z",
+      "speedKmS": 481,
+      "sourceLocation": "S35W77",
+      "activeRegion": 13683,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31057/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 481 km/s"
+    },
+    {
+      "id": "2024-05-20T21:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-20T21:12:00.000Z",
+      "speedKmS": 654,
+      "sourceLocation": "S28E33",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31060/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 654 km/s"
+    },
+    {
+      "id": "2024-05-20T20:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-20T20:12:00.000Z",
+      "speedKmS": 836,
+      "sourceLocation": "S20E35",
+      "activeRegion": 13688,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31055/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 836 km/s"
+    },
+    {
+      "id": "2024-05-20T05:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-20T05:36:00.000Z",
+      "speedKmS": 2678,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31034/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 2,678 km/s"
+    },
+    {
+      "id": "2024-05-19T19:09:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-19T19:09:00.000Z",
+      "speedKmS": 584,
+      "sourceLocation": "S10E33",
+      "activeRegion": 13685,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31042/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 584 km/s"
+    },
+    {
+      "id": "2024-05-19T17:09:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-19T17:09:00.000Z",
+      "speedKmS": 317,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31046/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 317 km/s"
+    },
+    {
+      "id": "2024-05-19T16:53:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-19T16:53:00.000Z",
+      "speedKmS": 456,
+      "sourceLocation": "N33W25",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31044/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 456 km/s"
+    },
+    {
+      "id": "2024-05-19T16:23:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-19T16:23:00.000Z",
+      "speedKmS": 327,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31051/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 327 km/s"
+    },
+    {
+      "id": "2024-05-19T14:23:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-19T14:23:00.000Z",
+      "speedKmS": 524,
+      "sourceLocation": "S10E35",
+      "activeRegion": 13685,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31032/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 524 km/s"
+    },
+    {
+      "id": "2024-05-19T03:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-19T03:36:00.000Z",
+      "speedKmS": 304,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31030/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 304 km/s"
+    },
+    {
+      "id": "2024-05-19T01:23:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-19T01:23:00.000Z",
+      "speedKmS": 426,
+      "sourceLocation": "S40E10",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31022/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 426 km/s"
+    },
+    {
+      "id": "2024-05-18T19:38:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-18T19:38:00.000Z",
+      "speedKmS": 375,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31028/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 375 km/s"
+    },
+    {
+      "id": "2024-05-18T13:38:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-18T13:38:00.000Z",
+      "speedKmS": 1585,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31018/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,585 km/s"
+    },
+    {
+      "id": "2024-05-18T06:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-18T06:24:00.000Z",
+      "speedKmS": 341,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31010/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 341 km/s"
+    },
+    {
+      "id": "2024-05-17T21:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-17T21:24:00.000Z",
+      "speedKmS": 1129,
+      "sourceLocation": "S11E65",
+      "activeRegion": 13685,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31005/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,129 km/s"
+    },
+    {
+      "id": "2024-05-17T18:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-17T18:48:00.000Z",
+      "speedKmS": 942,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31012/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 942 km/s"
+    },
+    {
+      "id": "2024-05-17T18:00:00-GST-001",
+      "type": "GST",
+      "time": "2024-05-17T18:00:00.000Z",
+      "maxKp": 6,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/GST/30993/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Geomagnetic storm on Earth (Kp 6)"
+    },
+    {
+      "id": "2024-05-17T13:25:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-17T13:25:00.000Z",
+      "speedKmS": 465,
+      "sourceLocation": "N28E45",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30986/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 465 km/s"
+    },
+    {
+      "id": "2024-05-17T12:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-17T12:48:00.000Z",
+      "speedKmS": 1134,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30974/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,134 km/s"
+    },
+    {
+      "id": "2024-05-17T04:28:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-17T04:28:00.000Z",
+      "speedKmS": 854,
+      "sourceLocation": "S10E15",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30989/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 854 km/s"
+    },
+    {
+      "id": "2024-05-17T04:17:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-17T04:17:00.000Z",
+      "speedKmS": 586,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30982/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 586 km/s"
+    },
+    {
+      "id": "2024-05-17T03:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-17T03:12:00.000Z",
+      "speedKmS": 545,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30998/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 545 km/s"
+    },
+    {
+      "id": "2024-05-17T00:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-17T00:12:00.000Z",
+      "speedKmS": 679,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30980/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 679 km/s"
+    },
+    {
+      "id": "2024-05-16T23:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-16T23:12:00.000Z",
+      "speedKmS": 569,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31000/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 569 km/s"
+    },
+    {
+      "id": "2024-05-16T18:00:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-16T18:00:00.000Z",
+      "speedKmS": 767,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/31002/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 767 km/s"
+    },
+    {
+      "id": "2024-05-16T13:38:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-16T13:38:00.000Z",
+      "speedKmS": 1452,
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30936/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,452 km/s"
+    },
+    {
+      "id": "2024-05-16T09:09:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-16T09:09:00.000Z",
+      "speedKmS": 374,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30972/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 374 km/s"
+    },
+    {
+      "id": "2024-05-16T08:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-16T08:12:00.000Z",
+      "speedKmS": 1298,
+      "sourceLocation": "S15E70",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30970/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,298 km/s"
+    },
+    {
+      "id": "2024-05-16T06:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-16T06:48:00.000Z",
+      "speedKmS": 1110,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30959/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,110 km/s"
+    },
+    {
+      "id": "2024-05-16T06:00:00-GST-001",
+      "type": "GST",
+      "time": "2024-05-16T06:00:00.000Z",
+      "maxKp": 6,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/GST/30929/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Geomagnetic storm on Earth (Kp 6)"
+    },
+    {
+      "id": "2024-05-16T04:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-16T04:36:00.000Z",
+      "speedKmS": 773,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30957/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 773 km/s"
+    },
+    {
+      "id": "2024-05-16T01:25:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-16T01:25:00.000Z",
+      "speedKmS": 1103,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30955/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,103 km/s"
+    },
+    {
+      "id": "2024-05-15T21:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-15T21:12:00.000Z",
+      "speedKmS": 1269,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30923/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,269 km/s"
+    },
+    {
+      "id": "2024-05-15T17:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-15T17:36:00.000Z",
+      "speedKmS": 732,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30968/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 732 km/s"
+    },
+    {
+      "id": "2024-05-15T14:53:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-15T14:53:00.000Z",
+      "speedKmS": 1570,
+      "activeRegion": 13685,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30948/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,570 km/s"
+    },
+    {
+      "id": "2024-05-15T10:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-15T10:48:00.000Z",
+      "speedKmS": 1162,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30920/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,162 km/s"
+    },
+    {
+      "id": "2024-05-15T10:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-15T10:36:00.000Z",
+      "speedKmS": 805,
+      "sourceLocation": "N35E35",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30940/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 805 km/s"
+    },
+    {
+      "id": "2024-05-15T10:00:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-15T10:00:00.000Z",
+      "speedKmS": 1205,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30913/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,205 km/s"
+    },
+    {
+      "id": "2024-05-15T08:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-15T08:48:00.000Z",
+      "speedKmS": 1082,
+      "sourceLocation": "S20W100",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30894/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,082 km/s"
+    },
+    {
+      "id": "2024-05-15T08:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-15T08:36:00.000Z",
+      "speedKmS": 1766,
+      "sourceLocation": "S15W90",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30891/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,766 km/s"
+    },
+    {
+      "id": "2024-05-14T17:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-14T17:48:00.000Z",
+      "speedKmS": 1292,
+      "sourceLocation": "N18E72",
+      "activeRegion": 13682,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30883/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,292 km/s"
+    },
+    {
+      "id": "2024-05-14T17:30:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-14T17:30:00.000Z",
+      "speedKmS": 1199,
+      "sourceLocation": "S19W96",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30873/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,199 km/s"
+    },
+    {
+      "id": "2024-05-14T17:00:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-14T17:00:00.000Z",
+      "speedKmS": 2119,
+      "sourceLocation": "S19W96",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30867/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 2,119 km/s"
+    },
+    {
+      "id": "2024-05-14T13:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-14T13:12:00.000Z",
+      "speedKmS": 676,
+      "sourceLocation": "S19W94",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30841/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 676 km/s"
+    },
+    {
+      "id": "2024-05-14T10:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-14T10:36:00.000Z",
+      "speedKmS": 763,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30915/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 763 km/s"
+    },
+    {
+      "id": "2024-05-14T10:09:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-14T10:09:00.000Z",
+      "speedKmS": 744,
+      "sourceLocation": "N25E35",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30856/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 744 km/s"
+    },
+    {
+      "id": "2024-05-14T04:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-14T04:48:00.000Z",
+      "speedKmS": 567,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30860/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 567 km/s"
+    },
+    {
+      "id": "2024-05-14T02:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-14T02:24:00.000Z",
+      "speedKmS": 502,
+      "sourceLocation": "S19W89",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30844/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 502 km/s"
+    },
+    {
+      "id": "2024-05-13T18:07:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-13T18:07:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30824/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-13T18:07:00-SEP-002",
+      "type": "SEP",
+      "time": "2024-05-13T18:07:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30825/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-13T16:19:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-13T16:19:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30820/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-13T14:00:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-13T14:00:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30817/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-13T13:10:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-13T13:10:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30807/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-13T12:44:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-13T12:44:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30811/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-13T09:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-13T09:12:00.000Z",
+      "speedKmS": 1456,
+      "sourceLocation": "S25W75",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30814/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,456 km/s"
+    },
+    {
+      "id": "2024-05-12T21:00:00-GST-001",
+      "type": "GST",
+      "time": "2024-05-12T21:00:00.000Z",
+      "maxKp": 6.33,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/GST/30798/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Geomagnetic storm on Earth (Kp 6.33)"
+    },
+    {
+      "id": "2024-05-12T13:00:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-12T13:00:00.000Z",
+      "speedKmS": 281,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30830/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 281 km/s"
+    },
+    {
+      "id": "2024-05-12T03:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-12T03:48:00.000Z",
+      "speedKmS": 602,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30755/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 602 km/s"
+    },
+    {
+      "id": "2024-05-12T02:00:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-12T02:00:00.000Z",
+      "speedKmS": 624,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30779/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 624 km/s"
+    },
+    {
+      "id": "2024-05-11T18:00:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-11T18:00:00.000Z",
+      "speedKmS": 268,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30765/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 268 km/s"
+    },
+    {
+      "id": "2024-05-11T16:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-11T16:24:00.000Z",
+      "speedKmS": 946,
+      "sourceLocation": "S17W53",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30742/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 946 km/s"
+    },
+    {
+      "id": "2024-05-11T04:07:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-11T04:07:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30717/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-11T03:12:00-CME-002",
+      "type": "CME",
+      "time": "2024-05-11T03:12:00.000Z",
+      "speedKmS": 1032,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30793/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,032 km/s"
+    },
+    {
+      "id": "2024-05-11T02:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-11T02:36:00.000Z",
+      "speedKmS": 485,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30744/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 485 km/s"
+    },
+    {
+      "id": "2024-05-11T02:10:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-11T02:10:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30714/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-11T01:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-11T01:36:00.000Z",
+      "speedKmS": 1263,
+      "sourceLocation": "S17W47",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30719/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,263 km/s"
+    },
+    {
+      "id": "2024-05-10T23:13:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-10T23:13:00.000Z",
+      "speedKmS": 445,
+      "sourceLocation": "S35E01",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30784/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 445 km/s"
+    },
+    {
+      "id": "2024-05-10T21:28:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-10T21:28:00.000Z",
+      "speedKmS": 717,
+      "sourceLocation": "S35E01",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30753/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 717 km/s"
+    },
+    {
+      "id": "2024-05-10T21:17:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-10T21:17:00.000Z",
+      "speedKmS": 678,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30751/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 678 km/s"
+    },
+    {
+      "id": "2024-05-10T16:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-10T16:36:00.000Z",
+      "speedKmS": 393,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30786/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 393 km/s"
+    },
+    {
+      "id": "2024-05-10T15:00:00-GST-001",
+      "type": "GST",
+      "time": "2024-05-10T15:00:00.000Z",
+      "maxKp": 9,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/GST/30693/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Geomagnetic storm on Earth (Kp 9)"
+    },
+    {
+      "id": "2024-05-10T14:50:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-10T14:50:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30684/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-10T13:35:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-10T13:35:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30677/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-10T13:02:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-10T13:02:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30676/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-10T12:59:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-10T12:59:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30675/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-10T07:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-10T07:12:00.000Z",
+      "speedKmS": 1018,
+      "sourceLocation": "S18W37",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30670/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,018 km/s"
+    },
+    {
+      "id": "2024-05-10T02:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-10T02:12:00.000Z",
+      "speedKmS": 232,
+      "sourceLocation": "N30E90",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30788/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 232 km/s"
+    },
+    {
+      "id": "2024-05-09T18:23:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-09T18:23:00.000Z",
+      "speedKmS": 895,
+      "sourceLocation": "S18W29",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30655/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 895 km/s"
+    },
+    {
+      "id": "2024-05-09T14:25:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-09T14:25:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30610/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-09T13:59:00-SEP-001",
+      "type": "SEP",
+      "time": "2024-05-09T13:59:00.000Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/30609/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Burst of fast solar particles (SEP)"
+    },
+    {
+      "id": "2024-05-09T09:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-09T09:24:00.000Z",
+      "speedKmS": 1330,
+      "sourceLocation": "S20W25",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30619/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,330 km/s"
+    },
+    {
+      "id": "2024-05-08T22:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-08T22:24:00.000Z",
+      "speedKmS": 1257,
+      "sourceLocation": "S20W17",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30640/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 1,257 km/s"
+    },
+    {
+      "id": "2024-05-08T19:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-08T19:12:00.000Z",
+      "speedKmS": 828,
+      "sourceLocation": "N10E20",
+      "activeRegion": 13667,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30612/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 828 km/s"
+    },
+    {
+      "id": "2024-05-08T12:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-08T12:24:00.000Z",
+      "speedKmS": 776,
+      "sourceLocation": "S20W11",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30564/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 776 km/s"
+    },
+    {
+      "id": "2024-05-08T05:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-08T05:36:00.000Z",
+      "speedKmS": 870,
+      "sourceLocation": "S22W10",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30589/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 870 km/s"
+    },
+    {
+      "id": "2024-05-07T19:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-07T19:48:00.000Z",
+      "speedKmS": 282,
+      "sourceLocation": "S19W08",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30583/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 282 km/s"
+    },
+    {
+      "id": "2024-05-07T16:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-07T16:12:00.000Z",
+      "speedKmS": 306,
+      "sourceLocation": "S19W06",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30580/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 306 km/s"
+    },
+    {
+      "id": "2024-05-07T07:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-07T07:48:00.000Z",
+      "speedKmS": 423,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30526/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 423 km/s"
+    },
+    {
+      "id": "2024-05-07T05:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-07T05:24:00.000Z",
+      "speedKmS": 430,
+      "sourceLocation": "S25E05",
+      "activeRegion": 13664,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30522/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 430 km/s"
+    },
+    {
+      "id": "2024-05-07T03:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-07T03:12:00.000Z",
+      "speedKmS": 381,
+      "sourceLocation": "S23E15",
+      "activeRegion": 13668,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30510/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 381 km/s"
+    },
+    {
+      "id": "2024-05-07T02:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-07T02:12:00.000Z",
+      "speedKmS": 628,
+      "sourceLocation": "S12E75",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30528/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 628 km/s"
+    },
+    {
+      "id": "2024-05-06T07:38:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-06T07:38:00.000Z",
+      "speedKmS": 510,
+      "sourceLocation": "N26W35",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30491/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 510 km/s"
+    },
+    {
+      "id": "2024-05-05T23:27:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-05T23:27:00.000Z",
+      "speedKmS": 344,
+      "sourceLocation": "S45W15",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30505/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 344 km/s"
+    },
+    {
+      "id": "2024-05-05T17:00:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-05T17:00:00.000Z",
+      "speedKmS": 756,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30496/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 756 km/s"
+    },
+    {
+      "id": "2024-05-05T15:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-05T15:48:00.000Z",
+      "speedKmS": 642,
+      "sourceLocation": "S19E20",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30507/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 642 km/s"
+    },
+    {
+      "id": "2024-05-05T13:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-05T13:24:00.000Z",
+      "speedKmS": 533,
+      "sourceLocation": "N26W23",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30542/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 533 km/s"
+    },
+    {
+      "id": "2024-05-05T08:09:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-05T08:09:00.000Z",
+      "speedKmS": 455,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30478/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 455 km/s"
+    },
+    {
+      "id": "2024-05-05T06:38:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-05T06:38:00.000Z",
+      "speedKmS": 283,
+      "sourceLocation": "N26W20",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30476/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 283 km/s"
+    },
+    {
+      "id": "2024-05-05T03:38:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-05T03:38:00.000Z",
+      "speedKmS": 443,
+      "sourceLocation": "N24W21",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30474/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 443 km/s"
+    },
+    {
+      "id": "2024-05-05T02:09:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-05T02:09:00.000Z",
+      "speedKmS": 516,
+      "sourceLocation": "N26W17",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30472/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 516 km/s"
+    },
+    {
+      "id": "2024-05-04T16:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-04T16:36:00.000Z",
+      "speedKmS": 428,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30544/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 428 km/s"
+    },
+    {
+      "id": "2024-05-04T13:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-04T13:12:00.000Z",
+      "speedKmS": 545,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30546/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 545 km/s"
+    },
+    {
+      "id": "2024-05-04T06:53:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-04T06:53:00.000Z",
+      "speedKmS": 804,
+      "sourceLocation": "N26W09",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30437/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 804 km/s"
+    },
+    {
+      "id": "2024-05-04T01:53:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-04T01:53:00.000Z",
+      "speedKmS": 446,
+      "sourceLocation": "N26W03",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30434/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 446 km/s"
+    },
+    {
+      "id": "2024-05-03T21:28:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-03T21:28:00.000Z",
+      "speedKmS": 509,
+      "sourceLocation": "N09E33",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30445/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 509 km/s"
+    },
+    {
+      "id": "2024-05-03T21:17:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-03T21:17:00.000Z",
+      "speedKmS": 548,
+      "sourceLocation": "N09E33",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30443/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 548 km/s"
+    },
+    {
+      "id": "2024-05-03T09:24:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-03T09:24:00.000Z",
+      "speedKmS": 652,
+      "sourceLocation": "N26E05",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30415/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 652 km/s"
+    },
+    {
+      "id": "2024-05-03T02:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-03T02:48:00.000Z",
+      "speedKmS": 841,
+      "sourceLocation": "N26E05",
+      "activeRegion": 13643,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30409/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 841 km/s"
+    },
+    {
+      "id": "2024-05-02T15:00:00-GST-001",
+      "type": "GST",
+      "time": "2024-05-02T15:00:00.000Z",
+      "maxKp": 6.67,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/GST/30399/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Geomagnetic storm on Earth (Kp 6.67)"
+    },
+    {
+      "id": "2024-05-02T10:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-02T10:36:00.000Z",
+      "speedKmS": 474,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30393/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 474 km/s"
+    },
+    {
+      "id": "2024-05-02T05:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-02T05:12:00.000Z",
+      "speedKmS": 325,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30380/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 325 km/s"
+    },
+    {
+      "id": "2024-05-02T03:12:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-02T03:12:00.000Z",
+      "speedKmS": 716,
+      "sourceLocation": "N25E21",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30391/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 716 km/s"
+    },
+    {
+      "id": "2024-05-01T23:16:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-01T23:16:00.000Z",
+      "speedKmS": 353,
+      "sourceLocation": "N25E22",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30384/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 353 km/s"
+    },
+    {
+      "id": "2024-05-01T17:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-01T17:36:00.000Z",
+      "speedKmS": 464,
+      "sourceLocation": "N25E25",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30382/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 464 km/s"
+    },
+    {
+      "id": "2024-05-01T12:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-01T12:36:00.000Z",
+      "speedKmS": 524,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30371/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 524 km/s"
+    },
+    {
+      "id": "2024-05-01T11:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-01T11:36:00.000Z",
+      "speedKmS": 569,
+      "sourceLocation": "N25E28",
+      "activeRegion": 13663,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30369/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 569 km/s"
+    },
+    {
+      "id": "2024-05-01T06:36:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-01T06:36:00.000Z",
+      "speedKmS": 794,
+      "sourceLocation": "S20W65",
+      "activeRegion": 13654,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30362/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 794 km/s"
+    },
+    {
+      "id": "2024-05-01T00:48:00-CME-001",
+      "type": "CME",
+      "time": "2024-05-01T00:48:00.000Z",
+      "speedKmS": 643,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30376/-1",
+      "linkLabel": "NASA DONKI record",
+      "title": "Cloud of solar gas (CME) — 643 km/s"
+    }
+  ]
+}

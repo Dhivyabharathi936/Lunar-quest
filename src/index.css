@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #01020a;
+  color: #e6f4ff;
+  font-family: Nunito, system-ui, sans-serif;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .glass-panel {
+    @apply rounded-2xl border border-cyan-400/30 bg-space-900/80 shadow-glow backdrop-blur-md;
+  }
+  .btn-primary {
+    @apply rounded-xl bg-gradient-to-b from-cyan-300 to-sky-500 px-6 py-3 font-display text-lg font-extrabold text-space-950 shadow-glow transition hover:scale-105 hover:brightness-110 active:scale-95 focus:outline-none focus-visible:ring-4 focus-visible:ring-cyan-200;
+  }
+  .btn-ghost {
+    @apply rounded-xl border border-cyan-400/40 px-4 py-2 font-bold text-cyan-100 transition hover:bg-cyan-400/10 focus:outline-none focus-visible:ring-4 focus-visible:ring-cyan-300/50;
+  }
+  .key {
+    @apply inline-flex min-w-[1.8rem] items-center justify-center rounded-md border border-cyan-300/50 bg-space-800 px-1.5 py-0.5 font-display text-xs font-bold text-cyan-100 shadow;
+  }
+}
+
+@keyframes float-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.animate-float-in { animation: float-in 0.35s ease-out both; }
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.animate-bob { animation: bob 1.6s ease-in-out infinite; }
+
+/* Station panel feedback animations */
+@keyframes pop {
+  0% { opacity: 0; transform: scale(0.9); }
+  60% { opacity: 1; transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+.animate-pop { animation: pop 0.35s ease-out both; }
+
+@keyframes meter-good {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+  30% { box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.9), 0 0 18px rgba(74, 222, 128, 0.6); }
+}
+@keyframes meter-bad {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(248, 113, 113, 0); }
+  30% { box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.9), 0 0 18px rgba(248, 113, 113, 0.6); }
+}
+.animate-meter-good { animation: meter-good 1.4s ease-out 2; }
+.animate-meter-bad { animation: meter-bad 1.4s ease-out 2; }
+
+@keyframes delta {
+  0% { opacity: 0; transform: translateY(6px) scale(0.6); }
+  25% { opacity: 1; transform: translateY(-2px) scale(1.2); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.animate-delta { animation: delta 0.6s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pop, .animate-meter-good, .animate-meter-bad, .animate-delta, .animate-bob, .animate-float-in { animation: none; }
+}
+
+/* Story scenes (station cards) */
+@keyframes lq-sway { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+.lq-sway { animation: lq-sway 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+@keyframes lq-drip { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(46px); opacity: 0; } }
+.lq-drip { animation: lq-drip 1.6s ease-in infinite; }
+@keyframes lq-bubble { 0% { transform: translateY(0) scale(0.6); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(-70px) scale(1.2); opacity: 0; } }
+.lq-bubble { animation: lq-bubble 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes lq-glow { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
+.lq-glow { animation: lq-glow 2s ease-in-out infinite; }
+@keyframes lq-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.2; } }
+.lq-blink { animation: lq-blink 0.9s steps(1) infinite; }
+.lq-blink-slow { animation: lq-blink 2.2s steps(1) infinite; }
+@keyframes lq-flow { to { stroke-dashoffset: -24; } }
+.lq-flow { animation: lq-flow 0.8s linear infinite; }
+.lq-flow-back { animation: lq-flow 0.8s linear infinite reverse; }
+@keyframes lq-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.25); } }
+.lq-pulse { animation: lq-pulse 0.7s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes lq-particle { 0% { transform: translate(0, 0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translate(40px, 60px); opacity: 0; } }
+.lq-particle { animation: lq-particle 1.1s linear infinite; }
+@keyframes lq-bump { 0%, 100% { translate: 0 0; } 50% { translate: 0 -1.5px; } }
+.lq-bump { animation: lq-bump 0.35s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .lq-sway, .lq-drip, .lq-bubble, .lq-glow, .lq-blink, .lq-blink-slow, .lq-flow, .lq-flow-back, .lq-pulse, .lq-particle, .lq-bump { animation: none; }
+}
